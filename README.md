@@ -1,4 +1,4 @@
-# 🌟 Lumina — Digital Mental Health & Psychological Support System
+# 🌟 Doctorina — Digital Mental Health & Psychological Support System
 
 Lumina is a comprehensive full-stack platform designed to provide accessible mental health support for students in higher education. It connects students with counselors, offers AI-assisted support, and streamlines appointment management through role-based dashboards.
 
